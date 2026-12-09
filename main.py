@@ -1,18 +1,14 @@
-#!/usr/bin/env python3
-"""ETH Tomorrow: Sharpest Price Call Wins entry for make.fun.
-
-Writes the entry line to /output/entry.txt.
-"""
-
 import os
 
-ENTRY = 'ETH slides to $1,340 tomorrow as a hawkish FOMC surprise extends ETF outflows and cracks $1,400 support. The call is dead on any hourly close above $1,485.'
+# Fixed entry text, revised with a clear invalidation.
+
+ENTRY = "ETH climbs tomorrow toward $1,520 as oversold positioning unwinds into the FOMC; the call is wrong below $1,385."
 
 
-def main() -> None:
+def main():
     os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(ENTRY + "\n")
+    with open("/output/entry.txt", "w", encoding="utf-8") as handle:
+        handle.write(ENTRY + "\n")
 
 
 if __name__ == "__main__":
